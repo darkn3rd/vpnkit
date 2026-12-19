@@ -1,4 +1,4 @@
-(version 4.14.3)
+(version 4.14.5)
 
 (install
  (all_platforms
@@ -16,15 +16,7 @@
      (withenv
       ((= MSYS2_ARG_CONV_EXCL *))
       (progn
-       (run
-        ./configure
-        (when false "")
-        (when false "")
-        (when false "")
-        (when false "")
-        --prefix=%{prefix}
-        --docdir=%{doc}/ocaml
-        -C)
+       (run ./configure --prefix=%{prefix} --docdir=%{doc}/ocaml -C)
        (run %{make} -j%{jobs}))))))
   ((((arch x86_64)
      (os macos))
@@ -36,10 +28,6 @@
       (progn
        (run
         ./configure
-        (when false "")
-        (when false "")
-        (when false "")
-        (when false "")
         --prefix=%{prefix}
         --docdir=%{doc}/ocaml
         -C
@@ -49,9 +37,10 @@
 
 (source
  (fetch
-  (url https://github.com/ocaml/ocaml/archive/4.14.3.tar.gz)
+  (url
+   https://github.com/ocaml/ocaml/releases/download/4.14.5/ocaml_4.14.5.tar.gz)
   (checksum
-   sha256=e510689183b2d62b0a7513ea7e47be80ddb9173377a2df436dbc1ca927a64689)))
+   sha256=608c30e5b97fc4568741db8e5e674a5a081ef08a3c4d17172deb1dc6c8825037)))
 
 (exported_env
  (= CAML_LD_LIBRARY_PATH "\%{lib}%/stublibs"))

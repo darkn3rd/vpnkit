@@ -5,7 +5,9 @@
  (url git+https://github.com/tarides/moby-vpnkit-opam-repository-archive#remove-dune-upper-constraint))
 
 (lock_dir
- (repositories upstream overlay archive-without-constraint))
+ (repositories upstream overlay archive-without-constraint)
+ ; the compiler vpnkit is built and tested with
+ (constraints (ocaml-base-compiler (= 4.14.5))))
 
 (pkg enabled)
 

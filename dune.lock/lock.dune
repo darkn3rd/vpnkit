@@ -8,9 +8,9 @@
  (complete true)
  (used
   ((source
-    https://github.com/ocaml/opam-repository.git#78d29aba187e8362b8ab86c189790c0af9153d4b))
+    https://github.com/ocaml/opam-repository.git#94fb0b5d422f475036923ea75cf220de5381eedf))
   ((source
-    https://github.com/ocaml-dune/opam-overlays.git#2a9543286ff0e0656058fee5c0da7abc16b8717d))
+    https://github.com/ocaml-dune/opam-overlays.git#934db65b311f36309fc0a7c198abf4bc92854c4e))
   ((source
     https://github.com/tarides/moby-vpnkit-opam-repository-archive#24903634463c6326850f3430c17ecfaf3ca6e8b2))))
 

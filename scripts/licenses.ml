@@ -913,6 +913,7 @@ the license in file toplevel/LICENSE-findlib.
   | "ocaml.4.14.0" | "ocaml-base-compiler.4.14.0"
   | "ocaml.4.14.1" | "ocaml-base-compiler.4.14.1"
   | "ocaml.4.14.2" | "ocaml-base-compiler.4.14.2"
+  | "ocaml.4.14.5" | "ocaml-base-compiler.4.14.5"
   | "ocaml-variants.4.08.0+mingw64c"
   | "ocaml-variants.4.13.1+mingw64c"
   | "seq.base" | "stdlib-shims.0.3.0" | "uchar.0.0.2" -> {

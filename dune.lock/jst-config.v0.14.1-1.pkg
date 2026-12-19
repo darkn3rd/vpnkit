@@ -1,0 +1,27 @@
+(version v0.14.1-1)
+
+(build
+ (all_platforms
+  ((action
+    (progn
+     (patch thread_id-unistd.patch)
+     (run dune build -p %{pkg-self:name} -j %{jobs}))))))
+
+(depends
+ (all_platforms
+  (ocaml base ppx_assert stdio dune dune-configurator)))
+
+(source
+ (fetch
+  (url
+   https://github.com/janestreet/jst-config/archive/refs/tags/v0.14.1.tar.gz)
+  (checksum
+   sha256=a4cab8a69c62d440de8b59f75e56ce2bbaac2448c4b123e07b8b17b629d0b271)))
+
+(extra_sources
+ (thread_id-unistd.patch
+  (fetch
+   (url
+    https://github.com/janestreet/jst-config/commit/a5cddd0e657b9fc3f6775da8ebdaa6d25446b649.patch?full_index=1)
+   (checksum
+    sha256=29130cc10e7248e8695d9e5ba0dd204cb2baac065bb25fa1e3642107aa7ff26c))))
